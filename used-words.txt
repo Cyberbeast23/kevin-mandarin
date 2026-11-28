@@ -613,3 +613,14 @@
 付款	fùkuǎn	to pay
 质量	zhìliàng	quality
 退货	tuìhuò	to return (an item)
+
+# Day 56 (2026-11-28): decorating for Christmas
+# Tone notes: 圣诞节 Shèngdàn Jié 4-4-2, 圣诞树 shèngdànshù 4-4-4, 装饰 zhuāngshì 1-4, 彩灯 cǎidēng 3-1, 挂 guà 4, 袜子 wàzi 4-0, 圣诞老人 Shèngdàn Lǎorén 4-4-3-2, 铃铛 língdang 2-0. Patterns 快…了; 一棵 (measure word for trees); 一起…吧; …里有…; 会 + verb (will); 响了. Signature: 我们一起挂彩灯吧！ Audio made with Google TTS zh-CN. Example-only extras (not headwords): 快到了 kuài dào le, 我们 wǒmen, 去 qù, 买 mǎi, 一棵 yì kē, 吧 ba, 这些 zhèxiē, 真 zhēn, 漂亮 piàoliang, 晚上 wǎnshang, 好看 hǎokàn, 一起 yìqǐ, 里 li, 有 yǒu, 糖果 tángguǒ, 今天 jīntiān, 会 huì, 来 lái, 听 tīng, 响 xiǎng.
+圣诞节	Shèngdàn Jié	Christmas
+圣诞树	shèngdànshù	Christmas tree
+装饰	zhuāngshì	decoration; to decorate
+彩灯	cǎidēng	string lights, coloured lights
+挂	guà	to hang
+袜子	wàzi	sock, stocking
+圣诞老人	Shèngdàn Lǎorén	Santa Claus
+铃铛	língdang	bell, jingle bell
