@@ -624,3 +624,14 @@
 袜子	wàzi	sock, stocking
 圣诞老人	Shèngdàn Lǎorén	Santa Claus
 铃铛	língdang	bell, jingle bell
+
+# Day 57 (2026-11-29): Sunday dim sum brunch
+# Tone notes: 早茶 zǎochá 3-2, 点心 diǎnxin 3-0, 包子 bāozi 1-0, 烧卖 shāomài 1-4, 茶壶 cháhú 2-2, 倒茶 dàochá 4-2, 蒸笼 zhēnglóng 1-2, 热闹 rènao 4-0. Patterns 喝早茶; 这家的…; 想 + verb; 还是…的 (still); …里没有…了; 我来给你… (let me … for you); 小心; 很烫. Signature: 我来给你倒茶。 Audio made with Google TTS zh-CN (edge-tts 403). Example-only extras (not headwords): 星期天 xīngqītiān, 喝 hē, 这家 zhè jiā, 好吃 hǎochī, 想 xiǎng, 一个 yí ge, 还是 hái shì, 热 rè, 没有 méiyǒu, 水 shuǐ, 来 lái, 给 gěi, 小心 xiǎoxīn, 烫 tàng, 周末 zhōumò, 饭馆 fànguǎn.
+早茶	zǎochá	morning tea, dim sum brunch
+点心	diǎnxin	dim sum, snacks
+包子	bāozi	steamed bun
+烧卖	shāomài	siu mai (open-top dumpling)
+茶壶	cháhú	teapot
+倒茶	dàochá	to pour tea
+蒸笼	zhēnglóng	bamboo steamer
+热闹	rènao	lively, bustling
