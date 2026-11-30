@@ -635,3 +635,14 @@
 倒茶	dàochá	to pour tea
 蒸笼	zhēnglóng	bamboo steamer
 热闹	rènao	lively, bustling
+
+# Day 58 (2026-11-30): end-of-month bills and budgeting
+# Tone notes: 月底 yuèdǐ 4-3, 账单 zhàngdān 4-1, 电费 diànfèi 4-4, 信用卡 xìnyòngkǎ 4-4-3, 预算 yùsuàn 4-4, 花钱 huāqián 1-2, 省钱 shěngqián 3-2, 记账 jìzhàng 4-4. Patterns 要…了 (it's time to); 这个月的…; 可以用…吗？; …不够了; 上个/下个 + time; verb + 太多了; 用 + tool + verb. Signature: 下个月我要省钱！ Audio made with Google TTS zh-CN (edge-tts 403). Example-only extras (not headwords): 今天 jīntiān, 交 jiāo, 房租 fángzū, 这个月 zhège yuè, 来 lái, 冬天 dōngtiān, 贵 guì, 可以 kěyǐ, 用 yòng, 不够 bú gòu, 上个周末 shàng ge zhōumò, 太多 tài duō, 下个月 xià ge yuè, 要 yào, 每天 měitiān, 手机 shǒujī.
+月底	yuèdǐ	end of the month
+账单	zhàngdān	bill (to pay)
+电费	diànfèi	electricity bill
+信用卡	xìnyòngkǎ	credit card
+预算	yùsuàn	budget
+花钱	huāqián	to spend money
+省钱	shěngqián	to save money, economize
+记账	jìzhàng	to track spending, keep accounts
