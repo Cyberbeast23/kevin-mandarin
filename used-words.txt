@@ -646,3 +646,14 @@
 花钱	huāqián	to spend money
 省钱	shěngqián	to save money, economize
 记账	jìzhàng	to track spending, keep accounts
+
+# Day 59 (2026-12-01): hot pot on a cold night
+# Tone notes: 火锅 huǒguō 3-1, 锅底 guōdǐ 1-3, 麻辣 málà 2-4, 涮 shuàn 4, 羊肉 yángròu 2-4, 豆腐 dòufu 4-neutral, 蘸料 zhànliào 4-4, 饱 bǎo 3. Patterns 天气冷了 (change with 了); 去 + verb + 吧; 你要什么…？; 太…了; …一下就…了; 还要 + measure + noun; 自己拿; 吃饱了. Signature: 天气冷了，我们去吃火锅吧！ Audio made with Google TTS zh-CN (edge-tts 403). Example-only extras (not headwords): 天气 tiānqì, 冷 lěng, 我们 wǒmen, 去 qù, 吃 chī, 吧 ba, 要 yào, 什么 shénme, 这个 zhège, 太辣了 tài là le, 肉 ròu, 一下 yíxià, 就 jiù, 熟 shú, 冬天 dōngtiān, 暖和 nuǎnhuo, 还 hái, 一盘 yì pán, 在 zài, 那边 nàbiān, 自己 zìjǐ, 拿 ná, 好吃 hǎochī.
+火锅	huǒguō	hot pot
+锅底	guōdǐ	soup base (for hot pot)
+麻辣	málà	numbing and spicy
+涮	shuàn	to swish-cook (in hot pot)
+羊肉	yángròu	lamb, mutton
+豆腐	dòufu	tofu
+蘸料	zhànliào	dipping sauce
+饱	bǎo	full (after eating)
