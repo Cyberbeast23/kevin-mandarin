@@ -657,3 +657,14 @@
 豆腐	dòufu	tofu
 蘸料	zhànliào	dipping sauce
 饱	bǎo	full (after eating)
+
+# Day 60 (2026-12-02): baking holiday cookies
+# Tone notes: 烤箱 kǎoxiāng 3-1, 饼干 bǐnggān 3-1, 黄油 huángyóu 2-2, 巧克力 qiǎokèlì 3-4-4, 搅拌 jiǎobàn 3-4, 烤 kǎo 3, 香 xiāng 1, 尝 cháng 2. Patterns …了吗？; 一起…吧; 再加一点; 在…里加…; 把…搅拌一下; 要 + verb + duration; 好香啊; verb reduplication 尝尝; 烤好了. Signature: 饼干烤好了，你尝尝！ Audio made with Google TTS zh-CN (edge-tts 403). Page now autosaves answers (localStorage) with a confirm-before-reset button. Example-only extras (not headwords): 热 rè, 吗 ma, 我们 wǒmen, 一起 yìqǐ, 做 zuò, 圣诞 Shèngdàn, 吧 ba, 再 zài, 加 jiā, 一点 yìdiǎn, 喜欢 xǐhuan, 在…里 zài…lǐ, 把 bǎ, 鸡蛋 jīdàn, 和 hé, 糖 táng, 一下 yíxià, 要 yào, 十五 shíwǔ, 分钟 fēnzhōng, 厨房 chúfáng, 好 hǎo, 啊 a, 你 nǐ.
+烤箱	kǎoxiāng	oven
+饼干	bǐnggān	cookie, biscuit
+黄油	huángyóu	butter
+巧克力	qiǎokèlì	chocolate
+搅拌	jiǎobàn	to mix, to stir
+烤	kǎo	to bake, to roast
+香	xiāng	smells good, fragrant
+尝	cháng	to taste, to try (food)
