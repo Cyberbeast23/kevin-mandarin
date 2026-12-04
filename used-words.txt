@@ -679,3 +679,14 @@
 摔倒	shuāidǎo	to fall down
 勇敢	yǒnggǎn	brave
 慢慢来	mànmàn lái	take your time, take it slow
+
+# Day 62 (2026-12-04): Friday night karaoke
+# Tone notes: 卡拉OK kǎlā OK 3-1 + English OK, 包厢 bāoxiāng 1-1, 点歌 diǎngē 3-1, 话筒 huàtǒng 4-3, 首 shǒu 3, 歌词 gēcí 1-2, 跑调 pǎodiào 3-4, 合唱 héchàng 2-4. Patterns 去唱…吧; 订了一个; 你先…吧; 把…给我; 一首 (yì shǒu, 一 tone change); 忘了; 老 + verb = always; 没关系; 一起…吧. Signature: 没关系，我们一起合唱吧！ Audio made with Google TTS zh-CN (edge-tts 403). Example-only extras (not headwords): 星期五 xīngqīwǔ, 晚上 wǎnshang, 我们 wǒmen, 去 qù, 唱 chàng, 吧 ba, 订 dìng, 了 le, 一个 yí ge, 小 xiǎo, 你 nǐ, 先 xiān, 请 qǐng, 把 bǎ, 给 gěi, 我 wǒ, 想 xiǎng, 一首 yì shǒu, 老歌 lǎo gē, 糟糕 zāogāo, 忘 wàng, 唱歌 chànggē, 老 lǎo (always), 哈哈 hāhā, 没关系 méi guānxi, 一起 yìqǐ.
+卡拉OK	kǎlā OK	karaoke
+包厢	bāoxiāng	private room (at karaoke, a restaurant)
+点歌	diǎngē	to pick a song (to sing)
+话筒	huàtǒng	microphone, mic
+首	shǒu	(measure word for songs and poems)
+歌词	gēcí	lyrics
+跑调	pǎodiào	to sing off-key
+合唱	héchàng	to sing together, chorus
