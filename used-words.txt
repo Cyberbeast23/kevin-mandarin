@@ -690,3 +690,14 @@
 歌词	gēcí	lyrics
 跑调	pǎodiào	to sing off-key
 合唱	héchàng	to sing together, chorus
+
+# Day 63 (2026-12-05): wrapping Christmas presents
+# Tone notes: 包装纸 bāozhuāngzhǐ 1-1-3, 盒子 hézi 2-0, 剪刀 jiǎndāo 3-1, 胶带 jiāodài 1-4, 丝带 sīdài 1-4, 卡片 kǎpiàn 3-4, 惊喜 jīngxǐ 1-3, 拆 chāi 1. Patterns 这张…真…; 先把…放进…里; 在哪儿; 快…了; 用…吧; 别忘了; 给…的; …以前; 不能. Signature: 圣诞节以前不能拆！ Audio made with Google TTS zh-CN (edge-tts 403). Example-only extras (not headwords): 这 zhè, 张 zhāng, 真 zhēn, 漂亮 piàoliang, 先 xiān, 把 bǎ, 礼物 lǐwù, 放进 fàng jìn, 里 li, 在 zài, 哪儿 nǎr, 快 kuài, 用完 yòng wán, 了 le, 我们 wǒmen, 用 yòng, 红色 hóngsè, 的 de, 吧 ba, 别 bié, 忘 wàng, 写 xiě, 是 shì, 给 gěi, 妈妈 māma, 圣诞节 Shèngdàn Jié, 以前 yǐqián, 不能 bù néng.
+包装纸	bāozhuāngzhǐ	wrapping paper
+盒子	hézi	box
+剪刀	jiǎndāo	scissors
+胶带	jiāodài	(sticky) tape
+丝带	sīdài	ribbon
+卡片	kǎpiàn	card (greeting card)
+惊喜	jīngxǐ	surprise
+拆	chāi	to open, unwrap (a present)
