@@ -701,3 +701,14 @@
 卡片	kǎpiàn	card (greeting card)
 惊喜	jīngxǐ	surprise
 拆	chāi	to open, unwrap (a present)
+
+# Day 64 (2026-12-06): Sunday walk with the dog
+# Tone notes: 遛狗 liùgǒu 4-3, 狗绳 gǒushéng 3-2, 尾巴 wěiba 3-0, 摇 yáo 2, 乖 guāi 1, 捡 jiǎn 3, 追 zhuī 1, 宠物 chǒngwù 3-4. Patterns 去+verb; 别忘了带…; 你看…; 一直+verb; 真+adj; 把…捡回来; 在…上; 有…吗. Signature: 你真乖！ Audio made with Google TTS zh-CN (edge-tts 403). Example-only extras (not headwords): 星期天 Xīngqītiān, 早上 zǎoshang, 去 qù, 别忘了 bié wàng le, 带 dài, 看 kàn, 它 tā, 小狗 xiǎogǒu, 一直 yìzhí, 真 zhēn, 把 bǎ, 球 qiú, 回来 huílai, 草地 cǎodì, 上 shang, 鸟 niǎo, 有 yǒu, 吗 ma.
+遛狗	liùgǒu	to walk the dog
+狗绳	gǒushéng	dog leash
+尾巴	wěiba	tail
+摇	yáo	to wag, to shake
+乖	guāi	well-behaved, good (of kids and pets)
+捡	jiǎn	to pick up, to fetch
+追	zhuī	to chase
+宠物	chǒngwù	pet
