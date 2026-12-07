@@ -712,3 +712,14 @@
 捡	jiǎn	to pick up, to fetch
 追	zhuī	to chase
 宠物	chǒngwù	pet
+
+# Day 65 (2026-12-07): fixing things around the house
+# Tone notes: 坏了 huài le 4-0, 修 xiū 1, 水龙头 shuǐlóngtóu 3-2-2, 漏水 lòushuǐ 4-3, 灯泡 dēngpào 1-4, 工具 gōngjù 1-4, 锤子 chuízi 2-0, 师傅 shīfu 1-0. Patterns …坏了; 会+verb+吗; 关不上; …了！; 去换…; 在…里; 请把…给我; 得叫…来. Signature: 你会修吗？ Audio made with Google TTS zh-CN. Example-only extras (not headwords): 这个 zhège, 灯 dēng, 会 huì, 关不上 guān bu shàng, 洗手间 xǐshǒujiān, 换 huàn, 新 xīn, 车库 chēkù, 请 qǐng, 把 bǎ, 给 gěi, 得 děi, 叫 jiào, 来 lái.
+坏了	huài le	broken, not working
+修	xiū	to fix, to repair
+水龙头	shuǐlóngtóu	tap, faucet
+漏水	lòushuǐ	to leak (water)
+灯泡	dēngpào	light bulb
+工具	gōngjù	tools
+锤子	chuízi	hammer
+师傅	shīfu	repairman, tradesperson (polite address)
