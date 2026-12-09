@@ -734,3 +734,14 @@
 叠	dié	to fold
 皱	zhòu	wrinkled
 缩水	suōshuǐ	to shrink (in the wash)
+
+# Day 67 (2026-12-09): taking a taxi
+# Tone notes: 打车 dǎchē 3-1, 后备箱 hòubèixiāng 4-4-1, 导航 dǎoháng 3-2, 路口 lùkǒu 4-3, 绕路 ràolù 4-4, 掉头 diàotóu 4-2, 靠边 kàobiān 4-1, 车费 chēfèi 1-4. Patterns 下雨了，…吧; 请打开…; 还有…分钟; 在下一个…往右拐; 别…; 走错了; 请在这儿…; 一共多少钱？ Signature: 请在这儿靠边停。 Audio made with Google TTS zh-CN (edge-tts 403). Example-only extras (not headwords): 下雨 xià yǔ, 师傅 shīfu, 打开 dǎkāi, 还有 hái yǒu, 分钟 fēnzhōng, 下一个 xià yí ge, 往右拐 wǎng yòu guǎi, 别 bié, 赶时间 gǎn shíjiān, 走错 zǒu cuò, 前面 qiánmiàn, 这儿 zhèr, 停 tíng, 一共 yígòng.
+打车	dǎchē	to take a taxi, to catch a ride
+后备箱	hòubèixiāng	car trunk
+导航	dǎoháng	GPS, navigation
+路口	lùkǒu	intersection
+绕路	ràolù	to take the long way, to detour
+掉头	diàotóu	to make a U-turn
+靠边	kàobiān	to pull over (to the side)
+车费	chēfèi	fare (taxi or bus fare)
