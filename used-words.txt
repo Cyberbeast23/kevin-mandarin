@@ -745,3 +745,14 @@
 掉头	diàotóu	to make a U-turn
 靠边	kàobiān	to pull over (to the side)
 车费	chēfèi	fare (taxi or bus fare)
+
+# Day 68 (2026-12-10): a video call with family
+# Tone notes: 视频 shìpín 4-2, 信号 xìnhào 4-4, 网速 wǎngsù 3-4, 静音 jìngyīn 4-1, 摄像头 shèxiàngtóu 4-4-2, 耳机 ěrjī 3-1, 时差 shíchā 2-1, 想念 xiǎngniàn 3-4. Patterns 每个周末都…; …不好，我听不清; 太…了; 开…了; 请打开…; 戴上…; 要注意…; …说她很… Signature: 你开静音了，我听不见你。 Audio made with Google TTS zh-CN. Example-only extras (not headwords): 周末 zhōumò, 听不清 tīng bu qīng, 慢 màn, 画面 huàmiàn, 卡住 kǎ zhù, 听不见 tīng bu jiàn, 戴上 dài shang, 声音 shēngyīn, 清楚 qīngchu, 家人 jiārén, 注意 zhùyì, 奶奶 nǎinai.
+视频	shìpín	video; to video-chat
+信号	xìnhào	signal (phone or Wi-Fi)
+网速	wǎngsù	internet speed
+静音	jìngyīn	mute (on mute)
+摄像头	shèxiàngtóu	camera (webcam)
+耳机	ěrjī	headphones, earbuds
+时差	shíchā	time difference (between time zones)
+想念	xiǎngniàn	to miss (someone)
