@@ -756,3 +756,14 @@
 耳机	ěrjī	headphones, earbuds
 时差	shíchā	time difference (between time zones)
 想念	xiǎngniàn	to miss (someone)
+
+# Day 69 (2026-12-11): browsing a bookstore
+# Tone notes: 书店 shūdiàn 1-4, 小说 xiǎoshuō 3-1, 推荐 tuījiàn 1-4, 封面 fēngmiàn 1-4, 作者 zuòzhě 4-3, 漫画 mànhuà 4-4, 畅销 chàngxiāo 4-1, 故事 gùshi 4-neutral. Patterns 周末我喜欢去…; 这本…很有意思; 你能…吗？; …的封面很漂亮; 这位…写了很多书; 孩子喜欢看…; 今年最…的书; 给我讲了一个… Signature: 你能推荐一本书吗？ Audio made with Google TTS zh-CN after Edge 403. Example-only extras (not headwords): 周末 zhōumò, 有意思 yǒu yìsi, 本 běn, 漂亮 piàoliang, 位 wèi, 写 xiě, 孩子 háizi, 今年 jīnnián, 最 zuì, 讲 jiǎng, 奶奶 nǎinai.
+书店	shūdiàn	bookstore
+小说	xiǎoshuō	novel
+推荐	tuījiàn	to recommend
+封面	fēngmiàn	cover (of a book)
+作者	zuòzhě	author, writer
+漫画	mànhuà	comic, manga
+畅销	chàngxiāo	best-selling
+故事	gùshi	story
