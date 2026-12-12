@@ -767,3 +767,13 @@
 漫画	mànhuà	comic, manga
 畅销	chàngxiāo	best-selling
 故事	gùshi	story
+# Day 70 (2026-12-12): a day on the ski hill
+# Tone notes: 缆车 lǎnchē 3-1, 雪道 xuědào 3-4, 头盔 tóukuī 2-1, 护目镜 hùmùjìng 4-4-4, 雪板 xuěbǎn 3-3 (said 2-3), 初学者 chūxuézhě 1-2-3, 教练 jiàoliàn 4-4, 陡 dǒu 3. Patterns 坐…上山吧; 这条…很长; …的时候一定要…; 太…了，戴上…吧; 租一块…; 请慢一点; 教我怎么…; 不敢 + verb. Signature: 我是初学者，请慢一点。 Audio made with Google TTS zh-CN after Edge 403. Example-only extras (not headwords): 坐 zuò, 上山 shàng shān, 条 tiáo, 长 cháng, 的时候 de shíhou, 一定 yídìng, 戴 dài, 亮 liàng, 租 zū, 块 kuài, 慢 màn, 一点 yìdiǎn, 教 jiāo, 怎么 zěnme, 停下来 tíng xiàlai, 坡 pō, 不敢 bù gǎn, 下去 xiàqu.
+缆车	lǎnchē	cable car, chairlift
+雪道	xuědào	ski run
+头盔	tóukuī	helmet
+护目镜	hùmùjìng	goggles
+雪板	xuěbǎn	snowboard, ski
+初学者	chūxuézhě	beginner
+教练	jiàoliàn	coach, instructor
+陡	dǒu	steep
