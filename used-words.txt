@@ -787,3 +787,13 @@
 扑克牌	pūkèpái	playing cards
 运气	yùnqi	luck
 平局	píngjú	a tie, a draw
+# Day 72 (2026-12-14): Monday morning meeting
+# Tone notes: 开会 kāihuì 1-4, 迟到 chídào 2-4, 老板 lǎobǎn 3-3 (said láobǎn), 报告 bàogào 4-4, 截止日期 jiézhǐ rìqī 2-3 4-1, 加班 jiābān 1-1, 讨论 tǎolùn 3-4, 记笔记 jì bǐjì 4-3-4. Signature: 我们来讨论一下这个问题。 Audio made with Google TTS zh-CN. Example-only extras (not headwords): 心情 xīnqíng, 份 fèn, 写完 xiě wán, 问题 wèntí, 的时候 de shíhou.
+开会	kāihuì	to have a meeting
+迟到	chídào	to be late
+老板	lǎobǎn	boss
+报告	bàogào	report
+截止日期	jiézhǐ rìqī	deadline
+加班	jiābān	to work overtime
+讨论	tǎolùn	to discuss
+记笔记	jì bǐjì	to take notes
