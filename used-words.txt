@@ -797,3 +797,13 @@
 加班	jiābān	to work overtime
 讨论	tǎolùn	to discuss
 记笔记	jì bǐjì	to take notes
+# Day 73 (2026-12-15): ordering takeout
+# Tone notes: 点外卖 diǎn wàimài 3-4-4, 订单 dìngdān 4-1, 优惠券 yōuhuìquàn 1-4-4, 骑手 qíshǒu 2-3, 配送费 pèisòngfèi 4-4-4, 备注 bèizhù 4-4, 门口 ménkǒu 2-3, 好评 hǎopíng 3-2. Signature: 请放在门口，谢谢。 Audio made with Google TTS zh-CN. Example-only extras (not headwords): 累 lèi, 已经 yǐjīng, 出发 chūfā, 张 zhāng, 分钟 fēnzhōng, 就到 jiù dào, 块钱 kuài qián, 写 xiě, 放在 fàng zài.
+点外卖	diǎn wàimài	to order takeout (delivery)
+订单	dìngdān	order (an online order)
+优惠券	yōuhuìquàn	coupon
+骑手	qíshǒu	delivery rider
+配送费	pèisòngfèi	delivery fee
+备注	bèizhù	note (special instructions)
+门口	ménkǒu	doorway, at the door
+好评	hǎopíng	good review, five-star rating
