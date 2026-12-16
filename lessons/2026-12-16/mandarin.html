@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mandarin (Dec. 16): Winter Storm Power Outage</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .char{font-size:2.2em;font-weight:bold;color:#e65100;line-height:1.2}
+  .jyut{font-family:Consolas,"Courier New",monospace;background:#fff3e0;padding:2px 8px;border-radius:8px;font-size:1.05em}
+  .card{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;align-items:center;border-left:8px solid #ef6c00;padding-left:14px}
+  .card .meta{grid-column:2}
+  .ex{margin-top:8px;background:#fff3e0;border-radius:10px;padding:8px 12px;font-size:.95em}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{font-weight:normal;color:#e65100}
+  .vrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 6px;border-bottom:1px dashed #eee}
+  .vrow .w{font-weight:bold;min-width:120px;font-size:1.3em}
+  .vrow.right{background:#f1f8e9} .vrow.wrong{background:#fff5f5}
+  select{font-size:.95em;padding:6px 8px;border-radius:8px;border:2px solid #ffb74d;max-width:100%;font-family:inherit}
+  .mark{font-size:1.2em;min-width:30px}
+  button.main{font-size:1em;padding:10px 20px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ef6c00;color:#fff;margin-top:10px}
+  button.main:hover{background:#e65100}
+  input[type=text]{font-size:1.05em;padding:8px 12px;border:2px solid #ffb74d;border-radius:10px;width:min(100%,320px);font-family:inherit}
+  button.check{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ef6c00;color:#fff}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffca28;color:#3e2723}
+  #final{display:none;text-align:center;border:4px solid #43a047;font-size:1.1em}
+  .tone{font-size:.85em;color:#ef6c00}
+
+  .audio-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 4px}
+  button.speak,button.record,button.play-mine,button.play-model,button.audio-ctrl{
+    font-size:1.05em;padding:14px 18px;min-height:52px;min-width:52px;
+    border:none;border-radius:14px;cursor:pointer;font-weight:bold;font-family:inherit;
+    touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+  }
+  button.speak,button.play-model,button.audio-ctrl.hear{background:#ef6c00;color:#fff}
+  button.speak:hover,button.play-model:hover,button.audio-ctrl.hear:hover{background:#e65100}
+  button.speak.playing{background:#43a047}
+  button.record{background:#e53935;color:#fff}
+  button.record:hover{background:#c62828}
+  button.record.recording{background:#ffca28;color:#3e2723;animation:pulse 1s infinite}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+  button.play-mine{background:#00897b;color:#fff}
+  button.play-mine:hover{background:#00695c}
+  button.play-mine:disabled{opacity:.45;cursor:not-allowed}
+  button.audio-ctrl.stop{background:#546e7a;color:#fff}
+  button.audio-ctrl.stop:hover{background:#37474f}
+  .practice{margin-top:14px;padding-top:12px;border-top:2px dashed #ffcc80}
+  .practice-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .rec-status{margin-top:8px;font-weight:bold;color:#ef6c00;font-size:.95em}
+  .rec-status.rec-on{color:#c62828}
+  .mic-msg{margin-top:8px;background:#fff3e0;border-left:6px solid #ef6c00;border-radius:10px;padding:10px 14px;font-size:.95em;color:#e65100}
+  .box[data-audio]{position:relative}
+  button.ex-hear{font-size:.85em;padding:8px 12px;min-height:44px;min-width:44px;margin-left:6px;vertical-align:middle}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>🗣️ Mandarin Day 74: Winter Storm Power Outage 停电了</h1>
+<p>Kevin, Day 74, Wednesday, December 16. A 暴风雪 <span class="jyut">bàofēngxuě</span> (blizzard) blows through overnight, and suddenly: 停电了！ <span class="jyut">Tíngdiàn le!</span> (The power's out!) The 暖气 <span class="jyut">nuǎnqì</span> (heating) stops, so you grab a 毯子 <span class="jyut">tǎnzi</span> (blanket) because you're starting to 发抖 <span class="jyut">fādǒu</span> (shiver). The flashlight needs a new 电池 <span class="jyut">diànchí</span> (battery), and when you step outside someone calls 小心！ <span class="jyut">Xiǎoxīn!</span> (Careful!) because of the ice. Finally, the lights flicker on: 电终于恢复了！ <span class="jyut">Diàn zhōngyú huīfù le!</span> (The power is finally back!) Old friends come back: 冷, 蜡烛, 手电筒 and 充电. Characters are <strong>Simplified Chinese</strong>. The pronunciation line is <strong>Hanyu Pinyin</strong> with tone marks.</p>
+
+<div class="box tipbox">
+  <strong>How to read the tones:</strong>
+  <ul>
+    <li><strong>1st</strong> ā high and flat · <strong>2nd</strong> á rising · <strong>3rd</strong> ǎ dipping · <strong>4th</strong> à falling. <strong>No mark</strong> means a short, light (neutral) syllable.</li>
+    <li><strong>Rise then fall:</strong> 停电 <span class="jyut">tíngdiàn</span> is 2-4. Flip it for 电池 <span class="jyut">diànchí</span>: 4-2.</li>
+    <li><strong>Three different tones:</strong> 暴风雪 <span class="jyut">bàofēngxuě</span> is 4-1-3: drop, hold high, then dip low.</li>
+    <li><strong>Low starts:</strong> 暖气 <span class="jyut">nuǎnqì</span> is 3-4, 小心 <span class="jyut">xiǎoxīn</span> is 3-1, and 毯子 <span class="jyut">tǎnzi</span> is 3 + a light neutral 子. Keep the 3rd tone low; it doesn't bounce back up.</li>
+    <li><strong>High starts:</strong> 发抖 <span class="jyut">fādǒu</span> is 1-3 and 恢复 <span class="jyut">huīfù</span> is 1-4.</li>
+    <li><strong>Building blocks:</strong> 停 stop + 电 electricity = power outage. 暴 violent + 风 wind + 雪 snow = blizzard. 电 electricity + 池 pool = battery. 暖 warm + 气 air = heating. 小 small + 心 heart = careful. Watch the tone change: 一条 <span class="jyut">yì tiáo</span>, and 不 stays <span class="jyut">bù</span> before 工作 <span class="jyut">gōngzuò</span>.</li>
+  </ul>
+</div>
+
+<h2>Part 1: Learn Today's Words</h2>
+<div class="box tipbox" style="background:#fff3e0;border-left-color:#ef6c00"><strong>Listen &amp; practise:</strong> Tap <em>Hear model</em> for the phrase (Mainland Mandarin). Then tap <em>Record</em>, say it, and compare with <em>Play my try</em> and <em>Play model</em>. <em>Hear example</em> plays the short sentence.</div>
+<div class="audio-bar">
+  <button type="button" class="audio-ctrl hear" id="playAll">🔊 Play all words</button>
+  <button type="button" class="audio-ctrl stop" id="stopAudio">⏹️ Stop</button>
+  <span class="tone">Plays every power-outage word with the English first.</span>
+</div>
+<div id="cards"></div>
+
+<h2>Part 2: Match the Meaning</h2>
+<div class="box">
+  <p>Match each Mandarin phrase to its English meaning.</p>
+  <div id="vmatch"></div>
+  <button type="button" class="main" id="checkMatch">Check my matching</button>
+  <div class="fb" id="matchFb"></div>
+</div>
+
+<h2>Part 3: What Would You Say?</h2>
+<p>Click the best Mandarin phrase for each situation. Only your <strong>first click</strong> counts toward your score.</p>
+<div id="mc"></div>
+
+<h2>Part 4: Type the Pinyin</h2>
+<p>Look at the characters and type Hanyu Pinyin. Tone marks (<span class="jyut">tíngdiàn</span>) or tone numbers (<span class="jyut">ting2 dian4</span>) both count. Neutral syllables get no mark and no number (<span class="jyut">xi huan</span>). Spaces between syllables are fine. The last two are review words from earlier lessons.</p>
+<div id="fill"></div>
+
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText"></span>
+  <button type="button" id="finishBtn">I'm done! Show my final score</button>
+  <button type="button" id="resetBtn" style="background:#eceff1;color:#37474f">↺ Start over</button>
+  <div style="font-size:.8em;color:#78909c;margin-top:4px">Your answers save automatically on this device.</div>
+</div>
+</div>
+
+<script src="../../audio/mandarin/player.js"></script>
+<script>
+var WORDS = [
+ {zh:"停电", py:"tíngdiàn", audio:"day74-01-ting2dian4-outage.mp3", en:"power outage; the power goes out",
+  ex_zh:"昨天晚上我们家停电了。", ex_py:"Zuótiān wǎnshang wǒmen jiā tíngdiàn le.", ex_en:"Last night the power went out at our place.",
+  ex_audio:"day74-01-ting2dian4-outage-ex.mp3"},
+ {zh:"暴风雪", py:"bàofēngxuě", audio:"day74-02-bao4feng1xue3-blizzard.mp3", en:"snowstorm, blizzard",
+  ex_zh:"暴风雪来了，大家都在家。", ex_py:"Bàofēngxuě lái le, dàjiā dōu zài jiā.", ex_en:"The blizzard is here, so everyone is staying home.",
+  ex_audio:"day74-02-bao4feng1xue3-blizzard-ex.mp3"},
+ {zh:"电池", py:"diànchí", audio:"day74-03-dian4chi2-battery.mp3", en:"battery",
+  ex_zh:"手电筒没有电池了。", ex_py:"Shǒudiàntǒng méiyǒu diànchí le.", ex_en:"The flashlight is out of batteries.",
+  ex_audio:"day74-03-dian4chi2-battery-ex.mp3"},
+ {zh:"暖气", py:"nuǎnqì", audio:"day74-04-nuan3qi4-heating.mp3", en:"heating, the heat",
+  ex_zh:"停电了，暖气也不工作了。", ex_py:"Tíngdiàn le, nuǎnqì yě bù gōngzuò le.", ex_en:"The power is out, so the heating stopped working too.",
+  ex_audio:"day74-04-nuan3qi4-heating-ex.mp3"},
+ {zh:"毯子", py:"tǎnzi", audio:"day74-05-tan3zi-blanket.mp3", en:"blanket",
+  ex_zh:"太冷了，给我一条毯子。", ex_py:"Tài lěng le, gěi wǒ yì tiáo tǎnzi.", ex_en:"It's too cold. Give me a blanket.",
+  ex_audio:"day74-05-tan3zi-blanket-ex.mp3"},
+ {zh:"发抖", py:"fādǒu", audio:"day74-06-fa1dou3-shiver.mp3", en:"to shiver, to tremble",
+  ex_zh:"我冷得发抖。", ex_py:"Wǒ lěng de fādǒu.", ex_en:"I'm so cold I'm shivering.",
+  ex_audio:"day74-06-fa1dou3-shiver-ex.mp3"},
+ {zh:"小心", py:"xiǎoxīn", audio:"day74-07-xiao3xin1-careful.mp3", en:"be careful, watch out",
+  ex_zh:"小心，地上有冰！", ex_py:"Xiǎoxīn, dìshang yǒu bīng!", ex_en:"Careful, there's ice on the ground!",
+  ex_audio:"day74-07-xiao3xin1-careful-ex.mp3"},
+ {zh:"恢复", py:"huīfù", audio:"day74-08-hui1fu4-restored.mp3", en:"to be restored, to come back",
+  ex_zh:"电终于恢复了！", ex_py:"Diàn zhōngyú huīfù le!", ex_en:"The power is finally back!",
+  ex_audio:"day74-08-hui1fu4-restored-ex.mp3"}
+];
+
+var PRAISE=["Nice work, Kevin!","正确！ Correct!","Yes — tones and all.","Excellent, Kevin!","Right. Say it once more out loud.","太棒了！ Power restored, Kevin!"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+function shuffled(arr,seed){var a=arr.slice(),s=seed;for(var i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;var j=Math.floor(s/233280*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+function buildCards(){
+  var box=document.getElementById("cards");
+  WORDS.forEach(function(w,i){
+    var d=document.createElement("div"); d.className="box";
+    if(w.audio){ d.setAttribute("data-audio", w.audio); d.setAttribute("data-audio-label", w.zh+" "+w.py); }
+    d.innerHTML='<div class="card">'+
+      '<div class="char">'+(i+1)+'. '+w.zh+'</div>'+
+      '<div class="meta"><div><span class="jyut">'+w.py+'</span> <span class="tone">← tap Hear model, then Record</span></div>'+
+      '<div><strong>'+w.en+'</strong></div></div></div>'+
+      '<div class="ex"><strong>Example:</strong> '+w.ex_zh+
+      ' <button type="button" class="speak ex-hear" data-file="'+w.ex_audio+'">🔊 Hear example</button><br>'+
+      '<span class="jyut">'+w.ex_py+'</span><br><em>'+w.ex_en+'</em></div>'+
+      '<div class="practice"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click", function(e){
+    var b=e.target.closest ? e.target.closest(".ex-hear") : null;
+    if(!b || !window.KevinMandarinAudio) return;
+    e.preventDefault();
+    KevinMandarinAudio.play(b.getAttribute("data-file"));
+  });
+}
+
+var matchScore=0, matchChecked=false;
+function buildMatch(){
+  var m=document.getElementById("vmatch");
+  var order=shuffled(WORDS.map(function(w){return w.py;}),637);
+  WORDS.forEach(function(w,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vm"+i;
+    var sel='<select id="vsel'+i+'" aria-label="Meaning of '+w.zh+'"><option value="">- choose English -</option>';
+    order.forEach(function(py){
+      var en=WORDS.find(function(x){return x.py===py;}).en;
+      sel+='<option value="'+py+'">'+en+'</option>';
+    });
+    sel+='</select>';
+    row.innerHTML='<span class="mark" id="vmk'+i+'"></span><span class="w">'+w.zh+'</span><span class="jyut">'+w.py+'</span>'+sel;
+    m.appendChild(row);
+  });
+}
+function checkMatch(){
+  var score=0, blank=0;
+  WORDS.forEach(function(w,i){
+    var v=document.getElementById("vsel"+i).value, ok=(v===w.py);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vm"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vmk"+i).textContent=ok?"✅":"❌";
+  });
+  matchScore=score; matchChecked=true; saveState();
+  var fb=document.getElementById("matchFb");
+  if(score===WORDS.length){ fb.className="fb good"; fb.textContent="🌟 "+score+" / "+WORDS.length+". Perfect matching, Kevin!"; }
+  else { fb.className="fb bad"; fb.textContent=score+" / "+WORDS.length+" correct"+(blank?" ("+blank+" blank)":"")+". Fix the ❌ ones and check again."; }
+  updateScore();
+}
+
+var MC = [
+ {q:"The lights and the fridge suddenly go off. What do you say?",
+  o:["停电了！","恢复了！","小心！","我给了好评。"], a:0,
+  e:"停电 (tíngdiàn) = power outage; 停电了 = the power's gone out."},
+ {q:"Which word means <strong>blizzard</strong>?",
+  o:["暖气","暴风雪","毯子","电池"], a:1,
+  e:"暴风雪 (bàofēngxuě): violent + wind + snow, 4-1-3."},
+ {q:"手电筒没有电池了。 What's the problem?",
+  o:["The flashlight is broken","The flashlight is out of batteries","The flashlight is lost","The flashlight is too bright"], a:1,
+  e:"电池 (diànchí) = battery: 4-2."},
+ {q:"停电了，暖气也不工作了。 What else stopped working?",
+  o:["The phone","The heating","The car","The internet"], a:1,
+  e:"暖气 (nuǎnqì) = heating: warm + air."},
+ {q:"太冷了，给我一条毯子。 What does the speaker want?",
+  o:["A blanket","A coat","Hot tea","A candle"], a:0,
+  e:"毯子 (tǎnzi) = blanket; its measure word is 条 (tiáo)."},
+ {q:"我冷得发抖。 How does the speaker feel?",
+  o:["So hot they're sweating","So cold they're shivering","So tired they're yawning","So happy they're laughing"], a:1,
+  e:"发抖 (fādǒu) = to shiver; 冷得发抖 = so cold that (I'm) shivering."},
+ {q:"Someone is about to step on an icy sidewalk. What do you shout?",
+  o:["恢复！","小心！","发抖！","停电！"], a:1,
+  e:"小心 (xiǎoxīn) = careful! Literally 'small heart'."},
+ {q:"电终于恢复了！ What happened?",
+  o:["The power finally came back","The power went out again","The storm got worse","The battery died"], a:0,
+  e:"恢复 (huīfù) = to be restored; 终于 = finally."}
+];
+var mcState=MC.map(function(){return{answered:false,firstRight:false,done:false};});
+function buildMC(){
+  var box=document.getElementById("mc");
+  MC.forEach(function(item,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="mc"+i;
+    var html="<div><strong>"+(i+1)+".</strong> "+item.q+"</div>";
+    item.o.forEach(function(opt,j){ html+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+". "+opt+"</button>"; });
+    html+='<div class="fb" id="mcfb'+i+'"></div>';
+    d.innerHTML=html; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=mcState[i], item=MC[i];
+    if(st.done)return;
+    var right=(j===item.a);
+    if(!st.answered){ st.answered=true; st.firstRight=right; }
+    mcLog.push([i,j]); saveState();
+    var fb=document.getElementById("mcfb"+i), card=document.getElementById("mc"+i);
+    if(right){ st.done=true; b.classList.add("sel-right"); card.className="box q right"; fb.className="fb good"; fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+item.e+"</span>"; }
+    else { b.classList.add("sel-wrong"); card.className="box q wrong"; fb.className="fb bad"; fb.textContent="❌ Not quite, Kevin. Look back at Part 1 and try again."; }
+    updateScore();
+  });
+}
+
+var FILL = [
+ {zh:"停电", accept:["ting2 dian4"], show:"tíngdiàn"},
+ {zh:"暴风雪", accept:["bao4 feng1 xue3"], show:"bàofēngxuě"},
+ {zh:"电池", accept:["dian4 chi2"], show:"diànchí"},
+ {zh:"暖气", accept:["nuan3 qi4"], show:"nuǎnqì"},
+ {zh:"毯子", accept:["tan3 zi","tan3 zi5","tan3 zi0"], show:"tǎnzi"},
+ {zh:"发抖", accept:["fa1 dou3"], show:"fādǒu"},
+ {zh:"小心", accept:["xiao3 xin1"], show:"xiǎoxīn"},
+ {zh:"恢复", accept:["hui1 fu4"], show:"huīfù"},
+ {zh:"蜡烛", accept:["la4 zhu2"], show:"làzhú"},
+ {zh:"充电", accept:["chong1 dian4"], show:"chōngdiàn"}
+];
+var fillState=FILL.map(function(){return{correct:false,tries:0};});
+
+var SYL_SRC = "a ai an ang ao ba bai ban bang bao bei ben beng bi bian biao bie bin bing bo bu ca cai can cang cao ce cen ceng cha chai chan chang chao che chen cheng chi chong chou chu chua chuai chuan chuang chui chun chuo ci cong cou cu cuan cui cun cuo da dai dan dang dao de dei den deng di dia dian diao die ding diu dong dou du duan dui dun duo e ei en eng er fa fan fang fei fen feng fo fou fu ga gai gan gang gao ge gei gen geng gong gou gu gua guai guan guang gui gun guo ha hai han hang hao he hei hen heng hong hou hu hua huai huan huang hui hun huo ji jia jian jiang jiao jie jin jing jiong jiu ju juan jue jun ka kai kan kang kao ke ken keng kong kou ku kua kuai kuan kuang kui kun kuo la lai lan lang lao le lei leng li lia lian liang liao lie lin ling liu lo long lou lu lv luan lve lun luo ma mai man mang mao me mei men meng mi mian miao mie min ming miu mo mou mu na nai nan nang nao ne nei nen neng ni nian niang niao nie nin ning niu nong nou nu nv nuan nve nuo o ou pa pai pan pang pao pei pen peng pi pian piao pie pin ping po pou pu qi qia qian qiang qiao qie qin qing qiong qiu qu quan que qun ran rang rao re ren reng ri rong rou ru rua ruan rui run ruo sa sai san sang sao se sen seng sha shai shan shang shao she shei shen sheng shi shou shu shua shuai shuan shuang shui shun shuo si song sou su suan sui sun suo ta tai tan tang tao te teng ti tian tiao tie ting tong tou tu tuan tui tun tuo wa wai wan wang wei wen weng wo wu xi xia xian xiang xiao xie xin xing xiong xiu xu xuan xue xun ya yan yang yao ye yi yin ying yo yong you yu yuan yue yun za zai zan zang zao ze zei zen zeng zha zhai zhan zhang zhao zhe zhei zhen zheng zhi zhong zhou zhu zhua zhuai zhuan zhuang zhui zhun zhuo zi zong zou zu zuan zui zun zuo";
+var SYLS = SYL_SRC.split(/\s+/);
+SYLS.sort(function(a,b){ return b.length - a.length || (a < b ? -1 : 1); });
+
+function normPy(s){
+  if(s==null) return null;
+  var map = {"ā":"a1","á":"a2","ǎ":"a3","à":"a4","ē":"e1","é":"e2","ě":"e3","è":"e4","ī":"i1","í":"i2","ǐ":"i3","ì":"i4","ō":"o1","ó":"o2","ǒ":"o3","ò":"o4","ū":"u1","ú":"u2","ǔ":"u3","ù":"u4","ǖ":"v1","ǘ":"v2","ǚ":"v3","ǜ":"v4","ü":"v"};
+  var raw = String(s).trim().toLowerCase();
+  if(raw.normalize) raw = raw.normalize("NFC");
+  raw = raw.replace(/u:/g,"ü");
+  var tmp = "";
+  for(var i=0;i<raw.length;i++){
+    tmp += (map[raw.charAt(i)]!==undefined) ? map[raw.charAt(i)] : raw.charAt(i);
+  }
+  raw = tmp.replace(/[^a-z0-5]+/g,"");
+  if(!raw) return null;
+  function matchAt(pos){
+    var res=[];
+    for(var s=0;s<SYLS.length;s++){
+      var syl = SYLS[s], j = pos, k = 0, tone = "", ok = true;
+      while(k < syl.length){
+        if(j >= raw.length){ ok = false; break; }
+        var ch = raw.charAt(j);
+        if(ch >= "0" && ch <= "5"){
+          if(tone){ ok = false; break; }
+          tone = ch; j++; continue;
+        }
+        if(ch !== syl.charAt(k)){ ok = false; break; }
+        j++; k++;
+      }
+      if(!ok || k !== syl.length) continue;
+      if(j < raw.length){
+        var nxt = raw.charAt(j);
+        if(nxt >= "0" && nxt <= "5"){
+          if(tone) continue;
+          tone = nxt; j++;
+        }
+      }
+      res.push({end:j, syl:syl, tone:tone});
+    }
+    return res;
+  }
+  function parse(pos){
+    if(pos >= raw.length) return [];
+    var c = matchAt(pos);
+    for(var i=0;i<c.length;i++){
+      var rest = parse(c[i].end);
+      if(rest){
+        var t = c[i].tone; if(t === "5" || t === "0") t = "";
+        return [c[i].syl + t].concat(rest);
+      }
+    }
+    return null;
+  }
+  var out = parse(0);
+  if(!out) return null;
+  return out.join(" ");
+}
+
+function buildFill(){
+  var box=document.getElementById("fill");
+  FILL.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> Type pinyin for <span class="char" style="font-size:1.4em">'+it.zh+'</span></div>'+
+      '<div class="row"><input type="text" id="fi'+i+'" autocomplete="off" spellcheck="false" aria-label="Pinyin for '+it.zh+'">'+
+      '<button type="button" class="check" data-i="'+i+'">Check</button></div><div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON"||!b.classList.contains("check"))return;
+    fillCheck(+b.getAttribute("data-i"));
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.tagName==="INPUT")fillCheck(+e.target.id.slice(2));});
+}
+function fillCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=fillState[i];
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the pinyin first.";return;}
+  st.tries++;
+  var got = normPy(val);
+  var ok = !!got && FILL[i].accept.indexOf(got) !== -1;
+  if(ok){
+    st.correct=true; document.getElementById("f"+i).className="box q right";
+    fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE)+(st.tries===1?" (first try!)":"")+" "+FILL[i].show;
+  } else {
+    st.correct=false; document.getElementById("f"+i).className="box q wrong";
+    fb.className="fb bad";
+    fb.textContent = got ? "❌ Not quite. Check every tone. A form that works: "+FILL[i].show+" or tone numbers."
+                         : "❌ Could not read that as pinyin. Try tone marks (tíngdiàn) or numbers (ting2 dian4).";
+  }
+  updateScore(); saveState();
+}
+
+function scores(){
+  var mc=0; mcState.forEach(function(s){if(s.firstRight)mc++;});
+  var f=0; fillState.forEach(function(s){if(s.correct)f++;});
+  return {match:matchScore, mc:mc, fill:f};
+}
+function updateScore(){
+  var s=scores();
+  document.getElementById("scoreText").textContent="Match: "+(matchChecked?s.match:"-")+"/"+WORDS.length+" · Situations: "+s.mc+"/"+MC.length+" · Pinyin: "+s.fill+"/"+FILL.length;
+}
+function finish(){
+  if(!matchChecked) checkMatch();
+  var s=scores(), total=WORDS.length+MC.length+FILL.length, got=s.match+s.mc+s.fill, pct=Math.round(100*got/total);
+  var msg = pct===100 ? "🏆 完美！ Perfect score, Kevin. The lights are back on!" :
+           pct>=80 ? "🌟 Strong work. Say 停电了！ and 电终于恢复了！ three times each, nice and smooth." :
+           pct>=60 ? "💪 Solid effort. Review the cards and retry the ❌ ones." :
+                     "🌱 Good start. Play all words, say each one three times, then retry.";
+  var f=document.getElementById("final"); f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+got+" / "+total+" ("+pct+"%)</h2>"+
+    "<p>Matching: "+s.match+"/"+WORDS.length+" · Situations (first try): "+s.mc+"/"+MC.length+" · Pinyin typing: "+s.fill+"/"+FILL.length+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#ef6c00'>Finished on "+new Date().toLocaleString("en-CA",{timeZone:"America/Vancouver"})+" PT</p>";
+  if(!restoring) f.scrollIntoView({behavior:"smooth"});
+  saveState();
+}
+var SAVE_KEY="kevin-mandarin-2026-12-16", mcLog=[], restoring=false, resetting=false;
+function saveState(){
+  if(restoring||resetting) return;
+  try{
+    var st={sel:WORDS.map(function(w,i){return document.getElementById("vsel"+i).value;}),
+            matchChecked:matchChecked, mcLog:mcLog,
+            fill:FILL.map(function(f,i){return document.getElementById("fi"+i).value;}),
+            fillState:fillState,
+            finished:document.getElementById("final").style.display==="block"};
+    localStorage.setItem(SAVE_KEY, JSON.stringify(st));
+  }catch(e){}
+}
+function restoreState(){
+  var st; try{ st=JSON.parse(localStorage.getItem(SAVE_KEY)||"null"); }catch(e){ st=null; }
+  if(!st) return;
+  restoring=true;
+  try{
+    (st.sel||[]).forEach(function(v,i){ var el=document.getElementById("vsel"+i); if(el) el.value=v; });
+    if(st.matchChecked) checkMatch();
+    (st.mcLog||[]).forEach(function(c){ var b=document.querySelector('#mc'+c[0]+' .opt[data-j="'+c[1]+'"]'); if(b) b.click(); });
+    (st.fill||[]).forEach(function(v,i){ var el=document.getElementById("fi"+i); if(el) el.value=v; });
+    (st.fillState||[]).forEach(function(s,i){ if(i<FILL.length && s && s.tries>0){ fillCheck(i); fillState[i].tries=s.tries; } });
+    updateScore();
+    if(st.finished) finish();
+  }catch(e){}
+  restoring=false;
+  mcLog=(st.mcLog||[]).slice();
+  saveState();
+}
+buildCards(); buildMatch(); buildMC(); buildFill(); updateScore();
+document.addEventListener("input",function(e){ if(e.target.matches&&e.target.matches("#fill input")) saveState(); });
+document.addEventListener("change",function(e){ if(e.target.matches&&e.target.matches("#vmatch select")) saveState(); });
+window.addEventListener("pagehide",saveState);
+restoreState();
+document.getElementById("resetBtn").addEventListener("click",function(){
+  if(!confirm("Start over? This clears all your answers on this page.")) return;
+  resetting=true;
+  try{ localStorage.removeItem(SAVE_KEY); }catch(e){}
+  location.reload();
+});
+if(window.KevinMandarinAudio) KevinMandarinAudio.wireLesson({playAllBtn:"#playAll",stopBtn:"#stopAudio",allFile:"day74-ALL-words.mp3"});
+document.getElementById("checkMatch").addEventListener("click",checkMatch);
+document.getElementById("finishBtn").addEventListener("click",finish);
+</script>
+</body>
+</html>

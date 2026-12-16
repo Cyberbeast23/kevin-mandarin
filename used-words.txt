@@ -807,3 +807,13 @@
 备注	bèizhù	note (special instructions)
 门口	ménkǒu	doorway, at the door
 好评	hǎopíng	good review, five-star rating
+# Day 74 (2026-12-16): winter storm power outage
+# Tone notes: 停电 tíngdiàn 2-4, 暴风雪 bàofēngxuě 4-1-3, 电池 diànchí 4-2, 暖气 nuǎnqì 3-4, 毯子 tǎnzi 3-0, 发抖 fādǒu 1-3, 小心 xiǎoxīn 3-1, 恢复 huīfù 1-4. Signature: 电终于恢复了！ Audio made with Google TTS zh-CN. Example-only extras (not headwords): 大家, 工作 (verb, to work), 条, 地上, 冰, 终于.
+停电	tíngdiàn	power outage
+暴风雪	bàofēngxuě	snowstorm, blizzard
+电池	diànchí	battery
+暖气	nuǎnqì	heating
+毯子	tǎnzi	blanket
+发抖	fādǒu	to shiver
+小心	xiǎoxīn	be careful
+恢复	huīfù	to be restored
