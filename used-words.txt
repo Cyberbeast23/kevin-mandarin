@@ -817,3 +817,13 @@
 发抖	fādǒu	to shiver
 小心	xiǎoxīn	be careful
 恢复	huīfù	to be restored
+# Day 75 (2026-12-17): annual checkup at the clinic
+# Tone notes: 体检 tǐjiǎn 3-3 (said tí-jiǎn), 挂号 guàhào 4-4, 护士 hùshi 4-0, 量血压 liáng xuèyā 2-4-1, 体温 tǐwēn 3-1, 抽血 chōuxiě 1-3, 深呼吸 shēn hūxī 1-1-1, 正常 zhèngcháng 4-2. Signature: 一切都正常！ Audio made with Google TTS zh-CN. Example-only extras (not headwords): 医院, 那边, 名字, 度, 不敢, 担心, 一切.
+体检	tǐjiǎn	medical checkup
+挂号	guàhào	to register at a clinic
+护士	hùshi	nurse
+量血压	liáng xuèyā	to take blood pressure
+体温	tǐwēn	body temperature
+抽血	chōuxiě	to draw blood
+深呼吸	shēn hūxī	to take a deep breath
+正常	zhèngcháng	normal
