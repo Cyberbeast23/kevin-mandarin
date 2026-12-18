@@ -827,3 +827,13 @@
 抽血	chōuxiě	to draw blood
 深呼吸	shēn hūxī	to take a deep breath
 正常	zhèngcháng	normal
+# Day 76 (2026-12-18): Friday night at the night market
+# Tone notes: 夜市 yèshì 4-4, 小吃 xiǎochī 3-1, 摊位 tānwèi 1-4, 烤串 kǎochuàn 3-4, 香味 xiāngwèi 1-4, 招牌 zhāopai 1-0 (also zhāopái), 扫码 sǎomǎ 3-3 (said sáo-mǎ), 打包 dǎbāo 3-1. Signature: 周五晚上我们去逛夜市吧！ Audio made with Google TTS zh-CN. Example-only extras (not headwords): 逛, 串, 闻到, 付款, 吃不完.
+夜市	yèshì	night market
+小吃	xiǎochī	street food, snacks
+摊位	tānwèi	stall, booth
+烤串	kǎochuàn	grilled skewers
+香味	xiāngwèi	aroma, good smell
+招牌	zhāopai	signboard, house specialty
+扫码	sǎomǎ	to scan a QR code
+打包	dǎbāo	to pack to go, takeaway
