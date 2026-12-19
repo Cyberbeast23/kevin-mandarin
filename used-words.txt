@@ -837,3 +837,13 @@
 招牌	zhāopai	signboard, house specialty
 扫码	sǎomǎ	to scan a QR code
 打包	dǎbāo	to pack to go, takeaway
+# Day 77 (2026-12-19): Saturday at the hot springs
+# Tone notes: 温泉 wēnquán 1-2, 泡澡 pàozǎo 4-3, 池子 chízi 2-0, 蒸汽 zhēngqì 1-4, 水温 shuǐwēn 3-1, 放松 fàngsōng 4-1, 按摩 ànmó 4-2, 桑拿 sāngná 1-2. Signature: 冬天去泡温泉太舒服了！ Audio made with Google TTS zh-CN. Example-only extras (not headwords): 泡, 睡得更好, 水面, 白白, 刚刚好, 烫, 预约, 蒸, 冰水.
+温泉	wēnquán	hot spring
+泡澡	pàozǎo	to soak in a bath
+池子	chízi	pool, tub
+蒸汽	zhēngqì	steam
+水温	shuǐwēn	water temperature
+放松	fàngsōng	to relax
+按摩	ànmó	massage
+桑拿	sāngná	sauna
