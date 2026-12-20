@@ -847,3 +847,13 @@
 放松	fàngsōng	to relax
 按摩	ànmó	massage
 桑拿	sāngná	sauna
+# Day 78 (2026-12-20): Sunday at the zoo
+# Tone notes: 动物园 dòngwùyuán 4-4-2, 熊猫 xióngmāo 2-1, 老虎 lǎohǔ 3-3 (said láo-hǔ), 大象 dàxiàng 4-4, 猴子 hóuzi 2-0, 长颈鹿 chángjǐnglù 2-3-4, 狮子 shīzi 1-0, 喂食 wèishí 4-2. Signature: 周日我们一家人去动物园。 Audio made with Google TTS zh-CN because Edge TTS returned 403. Example-only extras (not headwords): 周日, 一家人, 竹子, 吵醒, 鼻子, 跳来跳去, 脖子, 高处, 吓了一跳, 错过.
+动物园	dòngwùyuán	zoo
+熊猫	xióngmāo	panda
+老虎	lǎohǔ	tiger
+大象	dàxiàng	elephant
+猴子	hóuzi	monkey
+长颈鹿	chángjǐnglù	giraffe
+狮子	shīzi	lion
+喂食	wèishí	feeding (time); to feed animals
