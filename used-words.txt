@@ -857,3 +857,13 @@
 长颈鹿	chángjǐnglù	giraffe
 狮子	shīzi	lion
 喂食	wèishí	feeding (time); to feed animals
+# Day 79 (2026-12-21): Winter Solstice
+# Tone notes: 冬至 dōngzhì 1-4, 白天 báitiān 2-1, 黑夜 hēiyè 1-4, 汤圆 tāngyuán 1-2, 团圆 tuányuán 2-2, 芝麻 zhīma 1-0, 花生 huāshēng 1-1, 传统 chuántǒng 2-3. Signature: 今天是冬至，祝大家冬至快乐！ Audio made with gTTS zh-CN. Example-only extras (not headwords): 祝, 最短, 早点, 全家, 代表, 又香又甜, 或.
+冬至	dōngzhì	Winter Solstice
+白天	báitiān	daytime
+黑夜	hēiyè	night; dark night
+汤圆	tāngyuán	sweet glutinous rice balls (tangyuan)
+团圆	tuányuán	family reunion; to reunite
+芝麻	zhīma	sesame
+花生	huāshēng	peanut
+传统	chuántǒng	tradition; traditional
