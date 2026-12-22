@@ -867,3 +867,13 @@
 芝麻	zhīma	sesame
 花生	huāshēng	peanut
 传统	chuántǒng	tradition; traditional
+# Day 80 (2026-12-22): at a tea house
+# Tone notes: 茶馆 cháguǎn 2-3, 茶叶 cháyè 2-4, 茶杯 chábēi 2-1, 绿茶 lǜchá 4-2, 红茶 hóngchá 2-2, 乌龙茶 wūlóngchá 1-2-2, 泡茶 pàochá 4-2, 清香 qīngxiāng 1-1. Signature: 今天下午我们去茶馆喝茶吧。 Audio made with edge-tts zh-CN-XiaoxiaoNeural. Example-only extras (not headwords): 闻起来, 香, 暖和, 壶, 淡淡.
+茶馆	cháguǎn	tea house
+茶叶	cháyè	tea leaves
+茶杯	chábēi	teacup
+绿茶	lǜchá	green tea
+红茶	hóngchá	black tea (lit. red tea)
+乌龙茶	wūlóngchá	oolong tea
+泡茶	pàochá	to brew tea; to steep tea
+清香	qīngxiāng	delicate fragrance; light aroma
