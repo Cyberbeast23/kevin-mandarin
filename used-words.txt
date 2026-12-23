@@ -877,3 +877,13 @@
 乌龙茶	wūlóngchá	oolong tea
 泡茶	pàochá	to brew tea; to steep tea
 清香	qīngxiāng	delicate fragrance; light aroma
+# Day 81 (2026-12-23): at the bakery
+# Tone notes: 面包店 miànbāodiàn 4-1-4, 吐司 tǔsī 3-1, 牛角包 niújiǎobāo 2-3-1, 蛋挞 dàntǎ 4-3, 奶油 nǎiyóu 3-2, 出炉 chūlú 1-2, 酥脆 sūcuì 1-4, 纸袋 zhǐdài 3-4. Signature: 每天早上我都会路过那家面包店。 Audio made with edge-tts zh-CN-XiaoxiaoNeural. Example-only extras (not headwords): 路过, 全麦, 软, 腻, 烫手, 外皮, 店员.
+面包店	miànbāodiàn	bakery
+吐司	tǔsī	sliced bread; toast loaf
+牛角包	niújiǎobāo	croissant (lit. ox-horn bun)
+蛋挞	dàntǎ	egg tart
+奶油	nǎiyóu	cream; whipped cream
+出炉	chūlú	freshly baked; out of the oven
+酥脆	sūcuì	flaky and crispy
+纸袋	zhǐdài	paper bag
