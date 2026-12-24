@@ -887,3 +887,13 @@
 出炉	chūlú	freshly baked; out of the oven
 酥脆	sūcuì	flaky and crispy
 纸袋	zhǐdài	paper bag
+# Day 82 (2026-12-24): Christmas Eve
+# Tone notes: 平安夜 píng'ānyè 2-1-4, 平安果 píng'ānguǒ 2-1-3, 贺卡 hèkǎ 4-3, 祝福 zhùfú 4-2, 壁炉 bìlú 4-2, 花环 huāhuán 1-2, 庆祝 qìngzhù 4-4, 许愿 xǔyuàn 3-4. Signature: 平安夜我们全家人一起吃晚饭。 Audio made with edge-tts zh-CN-XiaoxiaoNeural. Example-only extras (not headwords): 全家人, 满满, 提前, 真诚, 翠绿, 聚, 夜晚, 悄悄.
+平安夜	píng'ānyè	Christmas Eve (lit. peaceful night)
+平安果	píng'ānguǒ	Christmas Eve apple (gifted for peace & safety)
+贺卡	hèkǎ	greeting card
+祝福	zhùfú	blessing; good wishes; to wish well
+壁炉	bìlú	fireplace
+花环	huāhuán	wreath; garland
+庆祝	qìngzhù	to celebrate
+许愿	xǔyuàn	to make a wish
