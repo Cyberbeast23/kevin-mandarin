@@ -907,3 +907,13 @@
 火鸡	huǒjī	turkey
 姜饼	jiāngbǐng	gingerbread
 温馨	wēnxīn	warm and cozy; heartwarming
+# Day 84 (2026-12-26): Boxing Day at Home
+# Tone notes: 节礼日 jiélǐrì 2-3-4, 睡懒觉 shuì lǎnjiào 4-3-4, 睡衣 shuìyī 4-1, 毛毯 máotǎn 2-3, 剩菜 shèngcài 4-4, 微波炉 wēibōlú 1-1-2, 热可可 rè kěkě 4-3-3 (sandhi 4-2-3), 追剧 zhuījù 1-4. Signature: 今天是节礼日，我们打算在家里好好休息。 Audio made with edge-tts zh-CN-XiaoxiaoNeural. Example-only extras (not headwords): 打算, 舒服, 客厅, 盖上, 昨晚, 土豆泥, 暖和, 沙发.
+节礼日	jiélǐrì	Boxing Day
+睡懒觉	shuì lǎnjiào	to sleep in
+睡衣	shuìyī	pajamas
+毛毯	máotǎn	blanket
+剩菜	shèngcài	leftovers
+微波炉	wēibōlú	microwave
+热可可	rè kěkě	hot cocoa; hot chocolate
+追剧	zhuījù	to binge-watch a show; to follow a TV series
