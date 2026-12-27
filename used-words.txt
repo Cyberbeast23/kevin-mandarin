@@ -917,3 +917,13 @@
 微波炉	wēibōlú	microwave
 热可可	rè kěkě	hot cocoa; hot chocolate
 追剧	zhuījù	to binge-watch a show; to follow a TV series
+# Day 85 (2026-12-27): Post-Holiday Tidy-Up
+# Tone notes: 收拾 shōushi 1-0, 乱七八糟 luànqībāzāo 4-1-1-1, 纸箱 zhǐxiāng 3-1, 回收 huíshōu 2-1, 分类 fēnlèi 1-4, 塑料 sùliào 4-4, 垃圾桶 lājītǒng 1-1-3, 吸尘器 xīchénqì 1-2-4. Signature: 圣诞节过后，客厅里需要好好收拾一下。 Audio made with edge-tts zh-CN-XiaoxiaoNeural. Example-only extras (not headwords): 过后, 包装纸, 压扁, 门口, 温哥华, 扔, 塑料袋, 塑料瓶, 箱子, 倒, 地毯.
+收拾	shōushi	to tidy up; to put things in order
+乱七八糟	luànqībāzāo	a total mess; topsy-turvy
+纸箱	zhǐxiāng	cardboard box
+回收	huíshōu	to recycle; recycling
+分类	fēnlèi	to sort (into categories)
+塑料	sùliào	plastic
+垃圾桶	lājītǒng	garbage can; trash bin
+吸尘器	xīchénqì	vacuum cleaner
