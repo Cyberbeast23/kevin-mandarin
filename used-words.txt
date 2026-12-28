@@ -927,3 +927,13 @@
 塑料	sùliào	plastic
 垃圾桶	lājītǒng	garbage can; trash bin
 吸尘器	xīchénqì	vacuum cleaner
+# Day 86 (2026-12-28): Exchanging a Gift
+# Tone notes: 换货 huànhuò 4-4, 收据 shōujù 1-4, 尺码 chǐmǎ 3-3 (said 2-3), 合身 héshēn 2-1, 退款 tuìkuǎn 4-3, 标签 biāoqiān 1-1, 服务台 fúwùtái 2-4-2, 礼品卡 lǐpǐnkǎ 3-3-3 (said 2-2-3). Signature: 这件毛衣太小了，我想换货。 Audio made with edge-tts zh-CN-XiaoxiaoNeural. Example-only extras (not headwords): 带上, 大一号, 试, 大号, 如果, 穿过, 退换货, 一楼, 的话, 商店.
+换货	huànhuò	to exchange (an item at a store)
+收据	shōujù	receipt
+尺码	chǐmǎ	size (clothing, shoes)
+合身	héshēn	to fit well (clothes)
+退款	tuìkuǎn	refund; to give a refund
+标签	biāoqiān	tag; label
+服务台	fúwùtái	service desk; customer service counter
+礼品卡	lǐpǐnkǎ	gift card
