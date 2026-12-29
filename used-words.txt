@@ -937,3 +937,13 @@
 标签	biāoqiān	tag; label
 服务台	fúwùtái	service desk; customer service counter
 礼品卡	lǐpǐnkǎ	gift card
+# Day 87 (2026-12-29): Looking Back on the Year
+# Tone notes: 回顾 huígù 2-4, 相册 xiàngcè 4-4, 回忆 huíyì 2-4, 难忘 nánwàng 2-4, 收获 shōuhuò 1-4, 进步 jìnbù 4-4, 遗憾 yíhàn 2-4, 感恩 gǎn'ēn 3-1. Signature: 年底了，我们来回顾一下这一年吧。 Audio made with edge-tts zh-CN-XiaoxiaoNeural. Example-only extras (not headwords): 年底, 打开, 今年, 美好, 家庭, 唯一, 陪着, 一直.
+回顾	huígù	to look back on; to review
+相册	xiàngcè	photo album
+回忆	huíyì	memory; to recall
+难忘	nánwàng	unforgettable
+收获	shōuhuò	gains; what you got out of something
+进步	jìnbù	to improve; progress
+遗憾	yíhàn	regret; a pity
+感恩	gǎn'ēn	to be grateful; thankful
