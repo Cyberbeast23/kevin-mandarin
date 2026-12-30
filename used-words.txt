@@ -947,3 +947,13 @@
 进步	jìnbù	to improve; progress
 遗憾	yíhàn	regret; a pity
 感恩	gǎn'ēn	to be grateful; thankful
+# Day 88 (2026-12-30): New Year's Resolutions
+# Tone notes: 计划 jìhuà 4-4, 目标 mùbiāo 4-1, 坚持 jiānchí 1-2, 习惯 xíguàn 2-4, 早起 zǎoqǐ 3-3 (said 2-3), 减肥 jiǎnféi 3-2, 努力 nǔlì 3-4, 实现 shíxiàn 2-4. Signature: 新的一年快到了，我在写新年计划。 Audio made with edge-tts zh-CN-XiaoxiaoNeural. Example-only extras (not headwords): 新年, 明年, 跑步, 养成, 打算, 过节, 只要, 希望.
+计划	jìhuà	plan; to plan
+目标	mùbiāo	goal; target
+坚持	jiānchí	to stick with it; to keep at it
+习惯	xíguàn	habit; to be used to
+早起	zǎoqǐ	to get up early
+减肥	jiǎnféi	to lose weight
+努力	nǔlì	to work hard; to make an effort
+实现	shíxiàn	to achieve; to make (a goal) come true
