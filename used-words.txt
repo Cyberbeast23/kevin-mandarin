@@ -957,3 +957,13 @@
 减肥	jiǎnféi	to lose weight
 努力	nǔlì	to work hard; to make an effort
 实现	shíxiàn	to achieve; to make (a goal) come true
+# Day 89 (2026-12-31): New Year's Eve
+# Tone notes: 跨年 kuànián 4-2, 倒数 dàoshǔ 4-3, 烟花 yānhuā 1-1, 零点 língdiǎn 2-3, 派对 pàiduì 4-4, 香槟 xiāngbīn 1-1, 熬夜 áoyè 2-4, 新年快乐 xīnnián kuàilè 1-2-4-4. Signature: 干杯！祝大家新年快乐！ Audio made with edge-tts zh-CN-XiaoxiaoNeural. Example-only extras (not headwords): 今晚, 一起, 秒, 港口, 漂亮, 开始, 参加, 准备, 不用.
+跨年	kuànián	to ring in the New Year; to see the old year out
+倒数	dàoshǔ	to count down
+烟花	yānhuā	fireworks
+零点	língdiǎn	midnight; twelve o'clock
+派对	pàiduì	party
+香槟	xiāngbīn	champagne
+熬夜	áoyè	to stay up late
+新年快乐	xīnnián kuàilè	Happy New Year
