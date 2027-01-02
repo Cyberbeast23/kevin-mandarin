@@ -977,3 +977,13 @@
 早午餐	zǎowǔcān	brunch
 宿醉	sùzuì	hangover; to be hungover
 万事如意	wànshì rúyì	may everything go your way (New Year wish)
+# Day 91 (2027-01-02): Saturday at the Aquarium
+# Tone notes: 水族馆 shuǐzúguǎn 3-2-3, 鲨鱼 shāyú 1-2, 海龟 hǎiguī 3-1, 水母 shuǐmǔ 3-3 (sandhi shuí), 章鱼 zhāngyú 1-2, 企鹅 qǐ'é 3-2, 海豚 hǎitún 3-2, 珊瑚 shānhú 1-2. Signature: 海豚跳出水面，大家都鼓掌了。 Audio made with edge-tts zh-CN-XiaoxiaoNeural. Example-only extras (not headwords): 星期六, 头上, 八十, 灯光, 聪明, 样子, 可爱, 水面, 鼓掌, 热带鱼, 游来游去.
+水族馆	shuǐzúguǎn	aquarium
+鲨鱼	shāyú	shark
+海龟	hǎiguī	sea turtle
+水母	shuǐmǔ	jellyfish
+章鱼	zhāngyú	octopus
+企鹅	qǐ'é	penguin
+海豚	hǎitún	dolphin
+珊瑚	shānhú	coral
